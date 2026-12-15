@@ -1,0 +1,86 @@
+{
+  "schema": [
+    {
+      "name": "minPlayers",
+      "type": "number",
+      "label": "Mínimo de Jugadores",
+      "default": 1,
+      "min": 1,
+      "max": 3,
+      "step": 1
+    },
+    {
+      "name": "maxPlayers",
+      "type": "number",
+      "label": "Máximo de Jugadores",
+      "default": 3,
+      "min": 1,
+      "max": 3,
+      "step": 1
+    },
+    {
+      "name": "truckBaseIntervalSec",
+      "type": "number",
+      "label": "Intervalo Camión (s)",
+      "default": 6,
+      "min": 2,
+      "max": 10,
+      "step": 0.5
+    },
+    {
+      "name": "startingCoins",
+      "type": "number",
+      "label": "Monedas Iniciales",
+      "default": 0,
+      "min": 0,
+      "max": 500,
+      "step": 25
+    },
+    {
+      "name": "rarityValueBonusPct",
+      "type": "number",
+      "label": "Bono Valor/Nivel (%)",
+      "default": 25,
+      "min": 10,
+      "max": 50,
+      "step": 5
+    },
+    {
+      "name": "streakDurationSec",
+      "type": "number",
+      "label": "Duración Racha (s)",
+      "default": 5,
+      "min": 2,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "name": "roundTargetScore",
+      "type": "number",
+      "label": "Meta Ronda Online",
+      "default": 100000,
+      "min": 5000,
+      "max": 1000000,
+      "step": 5000
+    },
+    {
+      "name": "tournamentRounds",
+      "type": "number",
+      "label": "Rondas de Torneo",
+      "default": 3,
+      "min": 1,
+      "max": 10,
+      "step": 1
+    }
+  ],
+  "values": {
+    "minPlayers": 1,
+    "maxPlayers": 3,
+    "truckBaseIntervalSec": 6,
+    "startingCoins": 0,
+    "rarityValueBonusPct": 25,
+    "streakDurationSec": 5,
+    "roundTargetScore": 100000,
+    "tournamentRounds": 3
+  }
+}
