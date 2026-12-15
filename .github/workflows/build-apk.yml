@@ -31,8 +31,6 @@ jobs:
       - name: Build game
         run: npm run build
 
-      - name: Add Android platform
-        run: npx cap add android
 
       - name: Sync Android
         run: npx cap sync android
