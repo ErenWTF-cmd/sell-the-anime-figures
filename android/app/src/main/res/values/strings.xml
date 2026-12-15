@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Sell the Anime Figures</string>
+    <string name="title_activity_main">Sell the Anime Figures</string>
+    <string name="package_name">com.selltheanimefigures.game</string>
+    <string name="custom_url_scheme">com.selltheanimefigures.game</string>
+</resources>
